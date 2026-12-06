@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0414-third-maximum-number](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0414-third-maximum-number) |
 | [0575-distribute-candies](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0575-distribute-candies) |
 | [0733-flood-fill](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0733-flood-fill) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0290-word-pattern](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [0575-distribute-candies](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0575-distribute-candies) |
@@ -39,11 +41,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0414-third-maximum-number](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0414-third-maximum-number) |
 | [0888-fair-candy-swap](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0888-fair-candy-swap) |
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0290-word-pattern](https://github.com/taesha101010/LeetCode_Solutions/tree/master/0290-word-pattern) |
